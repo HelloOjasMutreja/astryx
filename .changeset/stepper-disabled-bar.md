@@ -2,6 +2,6 @@
 '@astryxdesign/core': patch
 ---
 
-[fix] Stepper's separated progress bars now expose their disabled state to themes, so a disabled step's bar can be painted differently from an enabled bar.
+[fix] Stepper: a disabled step's progress bar now carries `disabled`, so a theme can paint it. It has no default disabled paint.
 
 @bezabyte
